@@ -1,8 +1,6 @@
-![Header](https://github.com/Taimkellizy/Taimkellizy/blob/18e96204a9171ede80a3b920adcf675b726b0f47/Arabify-banner.png)
+# 👋 Hi, I’m Taimullah
 
-# 👋 Hi, I’m Taim
-
-CS freshman & software developer originally from **Syria**, currently studying in **Egypt** 🇸🇾 🇪🇬  
+CS freshman & software developer originally from **Syria**, currently studying in **Egypt** 
 I build things with code — mostly web apps — and I care a lot about **clean architecture, real-world impact, and accessibility**, especially for Arabic users.
 
 I’m here to **ship**, learn fast, and get better every week.
@@ -22,6 +20,7 @@ I’m here to **ship**, learn fast, and get better every week.
 ### Languages
 ![Python](https://img.shields.io/badge/Python-3670A0?style=flat&logo=python&logoColor=ffdd54)
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+[![C++](https://img.shields.io/badge/C++-%2300599C.svg?logo=c%2B%2B&logoColor=white)](#)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
 
 ### Frontend
@@ -37,18 +36,21 @@ I’m here to **ship**, learn fast, and get better every week.
 ### Tools
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat&logo=adobephotoshop&logoColor=white)
 
 ---
 
 ## 🛠 Featured Project
-### **Arabify**
-> A client-side tool that scans HTML/CSS for Arabic readiness (RTL, typography, accessibility, performance).
 
-- React-based UI with live preview
-- Arabic accessibility & RTL analysis
-- Scoring system
-- Built for real developers, not just theory
+## **Meridian-Suite**
+Meridian is an all‑in‑one automation tool that globalizes any React app with a single command. Unlike traditional i18n libraries, it fully manages migration—modernizing CSS, extracting strings, setting up i18next, and enforcing translations via linter integration.
+### Key Features
+
+- **One-Command Setup**: `meridian init` handles the entire i18n process for you.
+- **CSS Modernization**: Automatically detects and replaces physical CSS properties (e.g., `margin-left`) with logical ones (e.g., `margin-inline-start`).
+- **Semantic String Extraction**: Uses Babel to scan JSX and automatically extract hardcoded strings to dynamic translation structures.
+- **Auto-Translation Engine**: Deep integration with Google Translate, DeepL, and LibreTranslate APIs. Adds new languages on the fly via CLI and dynamically scales UI components.
+- **Intelligent Component Injection**: Target specific DOM elements by HTML tag (`nav`, `header`, `custom`) or HTML ID (`#main-nav`), with granular append/prepend controls.
+- **Prevention via Linters (Coming Soon)**: Custom ESLint and Stylelint plugins to prevent future localization bugs will be available post-release.
 
 👉 Check it out in my pinned repositories.
 
