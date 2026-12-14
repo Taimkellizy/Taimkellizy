@@ -1,7 +1,6 @@
 # 👋 Hi, I'm Taimullah
 
-CS & AI student (MTI University, GPA 3.75/4.0) from **Syria** — started my degree in **Egypt**, now back in **Syria** and moving to a Syrian university soon.
-I build things with code — mostly web apps — and I care a lot about **clean architecture, real-world impact, and accessibility**, especially for **Arabic-first & RTL-friendly** experiences.
+CS & AI student at Arab International University (AIU) in Syria, after starting my degree at MTI University in Egypt (3.75/4.0 GPA). I build web applications with a focus on clean architecture, real-world impact, and accessible, Arabic-first and RTL-friendly experiences.
 
 I'm here to **ship**, learn fast, and get better every week.
 
